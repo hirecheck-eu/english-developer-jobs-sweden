@@ -1,0 +1,30 @@
+name: Update the list
+
+on:
+  schedule:
+    - cron: "10 5 * * *" # the ads are read again at 4:30 UTC (3:30 in summer)
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/update.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Take today's list
+        run: |
+          curl -fsS --retry 5 --retry-delay 60 --retry-all-errors https://jobs.hirecheck.eu/list.md -o new.md
+          # an empty or broken list never replaces a good one
+          test "$(grep -c '^| \[' new.md)" -ge 50
+          mv new.md README.md
+      - name: Save it
+        run: |
+          git config user.name "HireCheck"
+          git config user.email "hello@hirecheck.eu"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Jobs on $(date -u +%F)"
+          git push
