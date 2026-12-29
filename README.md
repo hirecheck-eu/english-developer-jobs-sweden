@@ -1,6 +1,6 @@
 # English-speaking developer jobs in Sweden
 
-**233 jobs are open today, 28 December 2026.** The ads are written in English and do not ask for Swedish. The list is made again every morning, the newest jobs first.
+**229 jobs are open today, 29 December 2026.** The ads are written in English and do not ask for Swedish. The list is made again every morning, the newest jobs first.
 
 Not sure where to start? [Tick what you know](https://jobs.hirecheck.eu/skills) and see how many of these fit you and which skill would open more. No account needed.
 
@@ -8,12 +8,12 @@ Not sure where to start? [Tick what you know](https://jobs.hirecheck.eu/skills) 
 - [JavaScript and TypeScript](#javascript-and-typescript): 30
 - [Front end](#front-end): 6
 - [C# / .NET](#c--net): 12
-- [Python](#python): 22
+- [Python](#python): 21
 - [C++, C and embedded](#c-c-and-embedded): 35
-- [DevOps and cloud](#devops-and-cloud): 29
-- [Data and machine learning](#data-and-machine-learning): 33
+- [DevOps and cloud](#devops-and-cloud): 28
+- [Data and machine learning](#data-and-machine-learning): 32
 - [Mobile](#mobile): 11
-- [Other](#other): 23
+- [Other](#other): 22
 
 ## Java and Kotlin
 
@@ -42,14 +42,14 @@ Not sure where to start? [Tick what you know](https://jobs.hirecheck.eu/skills) 
 | [Software Developer High Performance Computing (HPC)](https://www.comsol.com/company/careers/job/10241) | Comsol | Stockholm | Java, C++ | 7 Dec | 1 Mar |
 | [Software Engineer - BSS](https://career.telavox.com/jobs/8837648-software-engineer-bss?promotion=2326586-arbetsformedlingen) | Telavox | Göteborg | Java, React, TypeScript, LLMs, SQL, REST API | 3 Dec | 1 Jun |
 | [Software Engineer - CRM integrations](https://career.telavox.com/jobs/8815448-software-engineer-crm-integrations?promotion=2320053-arbetsformedlingen) | Telavox | Malmö | Java, Spring Boot, JavaScript, Salesforce, Dynamics 365, REST API | 30 Nov | 29 May |
-| [Software Engineer](https://sennagroup.se/en/careers/software-engineer/) | Senna | Stockholm | Java, TypeScript, JavaScript, Python, C# / .NET, C++ | 26 Nov | 1 Feb |
+| [Software Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31783336) | Senna | Stockholm | Java, TypeScript, JavaScript, Python, C# / .NET, C++ | 26 Nov | 1 Feb |
 | [Principal Server Engineer](https://career.snowprintstudios.com/jobs/8782354-principal-server-engineer/applications/new?promotion=2310839-arbetsformedlingen) | Snowprint Studios | Stockholm | Java, Kotlin | 24 Nov | 23 May |
 | [Back-End Developer – Identity &amp; Access Management (IAM)](https://careers.clavister.com/jobs/8710679-back-end-developer-identity-access-management-iam/applications/new?promotion=2293309-arbetsformedlingen) | Clavister Security | Stockholm | Java, React, TypeScript, JavaScript, Machine learning, Docker | 12 Nov | 11 May |
 | [Senior Automation Consultant \| UiPath &amp; Power Automate](https://career.vipas.se/jobs/8629833-senior-automation-consultant-uipath-power-automate?promotion=2268807-arbetsformedlingen) | VIPAS | Stockholm | Power Platform, Java, Python, C# / .NET, Embedded, Power BI | 28 Oct | 26 Apr |
 | [Senior Automation Consultant \| UiPath &amp; Power Automate](https://arbetsformedlingen.se/platsbanken/annonser/31655355) | VIPAS | Stockholm | Power Platform, Java, Python, C# / .NET, Embedded, Power BI | 28 Oct | 28 Mar |
 | [JAVA Developer (KeyCloak)](https://arbetsformedlingen.se/platsbanken/annonser/31612481) | TechStack Global | Solna | Java, Kotlin, Spring Boot, Hibernate, React, JavaScript | 19 Oct | 31 Mar |
 | [Software Engineer](https://career.nordnetab.com/jobs/3463710-software-engineer/applications/new?promotion=2224009-arbetsformedlingen) | Nordnet Bank | Stockholm | Java, Spring Boot, React, TypeScript, Node.js, Terraform | 1 Oct | 31 Jan |
-| [Senior Engineer](https://jobs.deel.com/klarna) | Klarna Bank | Stockholm | Java, JavaScript, Python | 27 Aug | 31 Dec |
+| [Senior Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31407906) | Klarna Bank | Stockholm | Java, JavaScript, Python | 27 Aug | 31 Dec |
 | [Genesys Developer](https://arbetsformedlingen.se/platsbanken/annonser/31276668) | TechStack Global |  | Java, JavaScript, Python, C# / .NET, Kafka, Docker | 16 Jul | 31 Dec |
 
 ## JavaScript and TypeScript
@@ -82,10 +82,10 @@ Not sure where to start? [Tick what you know](https://jobs.hirecheck.eu/skills) 
 | [Principal Software Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31580038) | Click to Hire |  | TypeScript, Node.js, GraphQL, Azure, CI/CD, Test automation | 9 Oct | 31 Dec |
 | [Senior Software Engineer](https://career.bannerflow.com/jobs/7506526-senior-software-engineer/applications/new?promotion=2219328-arbetsformedlingen) | Bannerflow | Stockholm | Angular, TypeScript, C# / .NET, MongoDB, Kubernetes, Azure | 29 Sep | 28 Mar |
 | [Fullstack Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31515428) | Spiich Labs | Stockholm | React, TypeScript, Node.js, PostgreSQL, LLMs, Docker | 24 Sep | 31 Dec |
-| [Software Engineer](https://legora.com/careers#open-roles) | Legora | Stockholm | React, Node.js, Kubernetes, AWS, Azure | 1 Sep | 26 Feb |
-| [Senior Software Engineer](https://legora.com/careers#open-roles) | Legora | Stockholm | React, TypeScript, Node.js, Kubernetes, AWS, Azure | 1 Sep | 26 Feb |
-| [Member of Technical Staff](https://legora.com/careers#open-roles) | Legora | Stockholm | React, TypeScript, Node.js, Kubernetes, AWS, Azure | 31 Aug | 26 Feb |
-| [Member of Technical Staff](https://legora.com/careers#open-roles) | Legora | Stockholm | React, Node.js, Kubernetes, AWS, Azure | 31 Aug | 26 Feb |
+| [Software Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31422754) | Legora | Stockholm | React, Node.js, Kubernetes, AWS, Azure | 1 Sep | 26 Feb |
+| [Senior Software Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31422707) | Legora | Stockholm | React, TypeScript, Node.js, Kubernetes, AWS, Azure | 1 Sep | 26 Feb |
+| [Member of Technical Staff](https://arbetsformedlingen.se/platsbanken/annonser/31420189) | Legora | Stockholm | React, TypeScript, Node.js, Kubernetes, AWS, Azure | 31 Aug | 26 Feb |
+| [Member of Technical Staff](https://arbetsformedlingen.se/platsbanken/annonser/31420200) | Legora | Stockholm | React, Node.js, Kubernetes, AWS, Azure | 31 Aug | 26 Feb |
 
 ## Front end
 
@@ -122,14 +122,13 @@ Not sure where to start? [Tick what you know](https://jobs.hirecheck.eu/skills) 
 | [Senior Software Developer - Adaptive Cruise Control](https://volvo-information-technology-ab.contactrh.com/jobs/9669/44646653) | Volvo Business Services | Göteborg | Python, C++, C, Embedded, AUTOSAR | 21 Dec | 10 Jan |
 | [Software Developer](https://antarosmedical.teamtailor.com/jobs/8917108-software-developer/applications/new?promotion=2352471-arbetsformedlingen) | Antaros Medical | Mölndal | Python, C# / .NET, C++, Azure, CI/CD, AI tools | 21 Dec | 19 Jun |
 | [Senior Application Developer – Control Systems &amp; Powertrain](https://www.alten.se/career/15785-Senior-Application-Developer-Control-Systems-Powertrain) | Alten Sverige | Göteborg | Python, C, MATLAB, Embedded | 18 Dec | 31 Jan |
-| [Tech Lead, Solna](https://easyapply.jobs/r/XKyU7lX27OxbeX3ydD6d) | PostNord Group | Solna | Python, Kafka, Kubernetes, Grafana, CI/CD, Linux | 18 Dec | 28 Dec |
 | [Staff Fullstack Engineer (Django)](https://careerssweden.sveasolar.com/jobs/8884013-staff-fullstack-engineer-django/applications/new?promotion=2347486-arbetsformedlingen) | SVEA renewable solar | Stockholm | Django, AWS | 17 Dec | 14 Jun |
 | [Software Developer](https://epiroc-rock-drills-ab.contactrh.com/jobs/9669/44638256) | Epiroc Rock Drills | Örebro | Python, C++ | 17 Dec | 10 Jan |
 | [Python Software Developer Scientific Platforms](https://jobs.nordicinvestin.se/jobs/8870343-python-software-developer-scientific-platforms/applications/new?promotion=2339956-arbetsformedlingen) | Nordic Investin Group | Malmö | Python, FastAPI, Test automation | 11 Dec | 9 Jun |
 | [Software Engineer, Developer Tools, Lund](https://www.aplitrak.com/?adid=bHVkdmlnLmZvcnNzbWFuLjI4NzA0LjEzNzY1QGF4aXNjb21tcy5hcGxpdHJhay5jb20) | Axis Communications | Lund | Python, C++, C, Embedded, Yocto, Docker | 11 Dec | 8 Jan |
 | [Lead Software Engineer, Lund](https://www.aplitrak.com/?adid=bHVkdmlnLmZvcnNzbWFuLjgxMDQ3LjEzNzY1QGF4aXNjb21tcy5hcGxpdHJhay5jb20) | Axis Communications | Lund | Python, C++, C, Embedded, Yocto, Docker | 11 Dec | 8 Jan |
-| [Senior Backend Developer till Utilifeed i Göteborg](https://4potentials.se/apply/) | Four potentials | Göteborg | Python, Go, PostgreSQL, Kubernetes, AWS, Terraform | 11 Dec | 10 Jan |
-| [Software Flow Developer](https://jobs.sinix.se/) | SiNIX Flow | Göteborg | Python, C++, Go, Docker, Kubernetes, CI/CD | 10 Dec | 1 Jun |
+| [Senior Backend Developer till Utilifeed i Göteborg](https://arbetsformedlingen.se/platsbanken/annonser/31844961) | Four potentials | Göteborg | Python, Go, PostgreSQL, Kubernetes, AWS, Terraform | 11 Dec | 10 Jan |
+| [Software Flow Developer](https://arbetsformedlingen.se/platsbanken/annonser/31835493) | SiNIX Flow | Göteborg | Python, C++, Go, Docker, Kubernetes, CI/CD | 10 Dec | 1 Jun |
 | [Senior Software Engineer IBM i, RPG &amp; Application Integration](https://veritaz.se/jobs/senior-software-engineer-ibm-i-rpg-application-integration-1876) | Veritaz | Göteborg | Python, Databricks, Azure, ServiceNow, CI/CD | 9 Dec | 8 Jan |
 | [Business System Analyst](https://jobs.tetrapak.com/job/Business-System-Analyst/101571-en_GB) | Aktiebolaget Tetra Pak | Lund | Python, SAP, Power Platform | 9 Dec | 31 Dec |
 | [Software engineer](https://arbetsformedlingen.se/platsbanken/annonser/31820234) | CLEEVEN SC | Stockholm | Python, C# / .NET, C++, C, MATLAB, CI/CD | 7 Dec | 7 Jan |
@@ -171,7 +170,7 @@ Not sure where to start? [Tick what you know](https://jobs.hirecheck.eu/skills) 
 | [Embedded Software Engineer – Development &amp; Integration – Gothenburg](https://arbetsformedlingen.se/platsbanken/annonser/31801728) | Guidance Forward | Göteborg | Embedded, Python, C++, C, AUTOSAR, CI/CD | 1 Dec | 31 Jan |
 | [Embedded engineer in Sweden](https://arbetsformedlingen.se/platsbanken/annonser/31794690) | Mission Consultancy Assistance Sweden | Göteborg | Embedded | 30 Nov | 9 Jan |
 | [Embedded Firmware Engineer within video streaming](https://careers.wrknest.se/jobs/8794115-embedded-firmware-engineer-within-video-streaming/applications/new?promotion=2312742-arbetsformedlingen) | Wrknest | Stockholm | Embedded, Node.js, Python, C++, C, Yocto | 25 Nov | 24 May |
-| [Senior Embedded Software Application Engineer](https://www.clicktohire.se/) | Click to Hire |  | Embedded, Python, LLMs, Machine learning, Docker, Kubernetes | 20 Nov | 31 Jan |
+| [Senior Embedded Software Application Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31761969) | Click to Hire |  | Embedded, Python, LLMs, Machine learning, Docker, Kubernetes | 20 Nov | 31 Jan |
 | [Senior/Principal Render Engineer](https://career.sharkmob.com/jobs/7814174-senior-principal-render-engineer/applications/new?promotion=2282446-arbetsformedlingen) | Sharkmob | Malmö | C++ | 5 Nov | 4 May |
 | [Embedded Software Integration Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31658087) | Click to Hire |  | Embedded, Python, C++, RTOS, CI/CD | 28 Oct | 31 Jan |
 | [Junior Embedded System Engineer](https://manomotion.teamtailor.com/jobs/8573946-junior-embedded-system-engineer/applications/new?promotion=2254810-arbetsformedlingen) | ManoMotion | Stockholm | Embedded, Python, C++, Computer vision, Machine learning, Linux | 20 Oct | 18 Apr |
@@ -190,9 +189,8 @@ Not sure where to start? [Tick what you know](https://jobs.hirecheck.eu/skills) 
 | [DevSecOps &amp; CI/CD Technical Lead](https://arbetsformedlingen.se/platsbanken/annonser/31891852) | Integro Consulting | Göteborg | CI/CD, Python, Docker, Kubernetes, Azure, Terraform | 22 Dec | 21 Jan |
 | [Java Cloud Developer](https://arbetsformedlingen.se/platsbanken/annonser/31891746) | Integro Consulting | Göteborg | Java, Kafka, Kubernetes, CI/CD | 22 Dec | 21 Jan |
 | [Software Engineer for the Pega Platform](https://jobs.swedbank.com/jobs/28901-software-engineer-for-the-pega-platform/applications/new?promotion=20035-arbetsformedlingen) | Swedbank | Sundbyberg | Java, CI/CD | 22 Dec | 15 Jan |
-| [Are you a Salesforce Platform Engineer and a Game Changer?](https://www.academicwork.se/lediga-jobb/p/platsbanken/OKBHHS) | Academic Work Sweden | Stockholm | Salesforce, CI/CD | 21 Dec | 19 Jun |
+| [Are you a Salesforce Platform Engineer and a Game Changer?](https://arbetsformedlingen.se/platsbanken/annonser/31884899) | Academic Work Sweden | Stockholm | Salesforce, CI/CD | 21 Dec | 19 Jun |
 | [Software Developer – AWS Serverless &amp; TypeScript](https://veritaz.se/jobs/software-developer-aws-serverless-typescript-1952?utm_source=arbetsformedlingen) | Veritaz | Göteborg | TypeScript, AWS, DynamoDB, Terraform, Microservices, CI/CD | 16 Dec | 5 Feb |
-| [Software Engineer (Springboot, Kubernetes, REST API) - Wcar](https://www.nordjobs.se/jobs/12309?utm_source=platsbanken) | markley Konsult | Göteborg | Spring Boot, REST API, Kubernetes, Java, PostgreSQL, DynamoDB | 16 Dec | 28 Dec |
 | [Senior Python Developer with AWS](https://arbetsformedlingen.se/platsbanken/annonser/31845177) | SkillHuset Sweden | Stockholm | Python, AWS, Angular, React, PostgreSQL, SQL | 12 Dec | 11 Jan |
 | [Senior Java Engineer – Build the Future in the Cloud](https://career.explipro.com/jobs/8874874-senior-java-engineer-build-the-future-in-the-cloud/applications/new?promotion=2341251-arbetsformedlingen) | Explipro Group | Göteborg | Java, Spring Boot, PostgreSQL, Docker, Kubernetes, AWS | 11 Dec | 9 Jun |
 | [WebAssembly Platform Engineer](https://jobs.nordicinvestin.se/jobs/8870405-webassembly-platform-engineer/applications/new?promotion=2340098-arbetsformedlingen) | Nordic Investin Group | Stockholm | CI/CD, Test automation | 11 Dec | 9 Jun |
@@ -220,13 +218,12 @@ Not sure where to start? [Tick what you know](https://jobs.hirecheck.eu/skills) 
 
 | Job | Company | Where | Asks for | Posted | Open until |
 |---|---|---|---|---|---|
+| [Applied AI Engineer](https://karriar.apotea.se/jobs/8946109-applied-ai-engineer/applications/new?promotion=2366486-arbetsformedlingen) | Apotea Sverige | Stockholm | LLMs | 28 Dec | 26 Jun |
 | [Data Scientist/Data Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31625771) | Integro Consulting | Göteborg | Python, Kafka, Spark, Databricks, Snowflake, Power BI | 23 Dec | 22 Jan |
 | [Senior Full-Stack Engineer, AI &amp; Data Platform](https://arbetsformedlingen.se/platsbanken/annonser/31889858) | Klimato | Stockholm | React, Vue, TypeScript, Node.js, NestJS, Python | 22 Dec | 3 Jan |
 | [Senior IT Developer - AI, Automation and Data Integration](https://careers.nordea.com/job-invite/7036/) | Nordea Bank Abp, filial i Sverige | Stockholm | Python, Snowflake, LLMs, Machine learning, SQL | 21 Dec | 31 Dec |
 | [AI-Native Software Engineering Intern](https://arbetsformedlingen.se/platsbanken/annonser/31884915) | Bosch Thermoteknik | Tranås | TypeScript, JavaScript, Python, C++, LLMs, AI tools | 21 Dec | 20 Jan |
 | [Senior Computer Vision Engineer / R&amp;D Lead](https://arbetsformedlingen.se/platsbanken/annonser/31868142) | Blue Cromos | Malmö | Computer vision, Python, C++, PyTorch, TensorFlow, Docker | 17 Dec | 31 Dec |
-| [AI Platform Engineer to Swedbank’s Group AI Accelerator](https://jobs.swedbank.com/jobs/28814-ai-platform-engineer-to-swedbank-s-group-ai-accelerator/applications/new?promotion=20000-arbetsformedlingen) | Swedbank | Sundbyberg | LLMs | 15 Dec | 28 Dec |
-| [AI Platform Engineer to Swedbank’s Group AI Accelerator](https://jobs.swedbank.com/jobs/28813-ai-platform-engineer-to-swedbank-s-group-ai-accelerator/applications/new?promotion=19999-arbetsformedlingen) | Swedbank | Sundbyberg | Python, LLMs, MLOps, Kubernetes, Azure, Terraform | 15 Dec | 28 Dec |
 | [AI Solution Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31847188) | EPAM Systems (Nordic) | Göteborg | Python, C# / .NET, LLMs, MLOps, Docker, Kubernetes | 14 Dec | 13 Jan |
 | [Salesforce Developer Consultant](https://arbetsformedlingen.se/platsbanken/annonser/31847163) | Primendro | Ale | Salesforce, Databricks, Power BI, AWS, Azure, Google Cloud | 14 Dec | 31 Dec |
 | [Geospatial Data Engineer Network Planning](https://jobs.nordicinvestin.se/jobs/8870753-geospatial-data-engineer-network-planning/applications/new?promotion=2340471-arbetsformedlingen) | Nordic Investin Group | Örebro | Python, SQL | 11 Dec | 9 Jun |
@@ -234,18 +231,18 @@ Not sure where to start? [Tick what you know](https://jobs.hirecheck.eu/skills) 
 | [Senior Edge AI C Plus Plus Developer](https://jobs.nordicinvestin.se/jobs/8870398-senior-edge-ai-c-plus-plus-developer/applications/new?promotion=2340090-arbetsformedlingen) | Nordic Investin Group | Göteborg | C++, Test automation | 11 Dec | 9 Jun |
 | [Frontend Engineer Data Intensive Applications](https://jobs.nordicinvestin.se/jobs/8870420-frontend-engineer-data-intensive-applications/applications/new?promotion=2340126-arbetsformedlingen) | Nordic Investin Group | Linköping | CI/CD | 11 Dec | 9 Jun |
 | [Applied AI Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31838395) | Tata Technologies Nordics | Göteborg | Python, C# / .NET, LLMs, Azure, Power Platform, CI/CD | 10 Dec | 9 Jan |
-| [Systemutvecklare – AI Infrastructure &amp; Developer Platforms](https://newly.app/careers) | Small Scale Labs | Lidingö | React Native, TypeScript, Node.js, LLMs, Android, iOS | 10 Dec | 6 Jan |
+| [Systemutvecklare – AI Infrastructure &amp; Developer Platforms](https://arbetsformedlingen.se/platsbanken/annonser/31825206) | Small Scale Labs | Lidingö | React Native, TypeScript, Node.js, LLMs, Android, iOS | 10 Dec | 6 Jan |
 | [Senior Software Engineer AI, Novacura](https://job.novacura.com/jobs/8781770-senior-software-engineer-ai-novacura/applications/new?promotion=2334290-arbetsformedlingen) | Novacura | Göteborg | Python, C# / .NET, LLMs, Azure | 9 Dec | 7 Jun |
 | [Senior Data Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31827010) | Baronit | Stockholm | Python, PostgreSQL, SQL Server, MySQL, Kafka, Spark | 8 Dec | 7 Jan |
 | [Lead Data Engineer, Recommerce](https://easyapply.jobs/r/xLoGJ2x27LICixU4ulu) | Vend Marketplaces | Stockholm | Kafka, Snowflake, BigQuery, dbt, Google Cloud | 8 Dec | 3 Jan |
 | [Machine Learning Engineer](https://jobs.smartrecruiters.com/AFRY/744000165726177-machine-learning-engineer?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0) | AFRY | Malmö | Machine learning, Java, Python, Scala, Kafka, Spark | 7 Dec | 5 Feb |
 | [Machine Learning Engineer](https://jobs.smartrecruiters.com/AFRY/744000165726177-machine-learning-engineer?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0) | AFRY | Malmö | Machine learning, Java, Python, Scala, Kafka, Spark | 7 Dec | 5 Feb |
 | [Machine Learning Engineer](https://jobs.smartrecruiters.com/AFRY/744000165725720-machine-learning-engineer?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0) | AFRY | Malmö | Machine learning, Java, Python, Scala, Kafka, Spark | 7 Dec | 5 Feb |
-| [Java Developer Data Platform](https://www.kambi.com/careers/) | Kambi Sweden | Stockholm | Java, Spring Boot, MongoDB, Kafka, Kubernetes, AWS | 2 Dec | 31 Mar |
+| [Java Developer Data Platform](https://arbetsformedlingen.se/platsbanken/annonser/31804103) | Kambi Sweden | Stockholm | Java, Spring Boot, MongoDB, Kafka, Kubernetes, AWS | 2 Dec | 31 Mar |
 | [Analytics Engineer in-house](https://jobs.lever.co/netlight/349c9bae-5dc1-43c0-b5f9-fe82432fc213) | Netlight Consulting | Stockholm | Python, Snowflake, dbt, Power BI, SQL, CI/CD | 1 Dec | 28 Feb |
 | [Software Engineer - Machine Learning or Computer Vision](https://jobs.volumental.com/jobs/8724853-software-engineer-machine-learning-or-computer-vision/applications/new?promotion=2303279-arbetsformedlingen) | Volumental | Stockholm | Computer vision, Machine learning, Python, C++, Go, BigQuery | 19 Nov | 18 May |
 | [AI Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31723861) | Nexer Telescope | Lund | Python, FastAPI, PyTorch, LLMs, Machine learning, SQL | 12 Nov | 10 Feb |
-| [Data Engineer](https://leovegasgroup.com/careers/open-positions/) | Gears of Leo | Stockholm | Python, Kafka, BigQuery, Airflow, dbt, Google Cloud | 9 Nov | 31 Dec |
+| [Data Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31706295) | Gears of Leo | Stockholm | Python, Kafka, BigQuery, Airflow, dbt, Google Cloud | 9 Nov | 31 Dec |
 | [AI Engineer](https://careers.redeploy.com/jobs/7489283-genai-developer) | Redeploy | Stockholm | React, Python, Databricks, LLMs, MLOps, Docker | 30 Oct | 31 Dec |
 | [Deep Learning Engineer](https://career.univrses.com/jobs/2250595-deep-learning-engineer/applications/new?promotion=2215626-arbetsformedlingen) | Univrses | Stockholm | Machine learning, Python, C++, Computer vision, CI/CD | 25 Sep | 24 Mar |
 | [Machine Learning Engineer](https://modulai.teamtailor.com/jobs/1104520-machine-learning-engineer) | Modulai | Stockholm | Machine learning, Python, Redis, Elasticsearch, Airflow, LLMs | 21 Aug | 11 Feb |
@@ -289,7 +286,6 @@ Not sure where to start? [Tick what you know](https://jobs.hirecheck.eu/skills) 
 | [System Engineer](https://multimind.zerolime.se/ams/?828e3ca4-d20d-4dfe-8f2d-9a5d2ddf5a28) | MultiMind Holding | Stockholm | Azure, Linux | 10 Dec | 9 Jan |
 | [Senior SAP Ariba Consultant](https://arbetsformedlingen.se/platsbanken/annonser/31834255) | Nexer Telescope | Lund | SAP, ServiceNow | 9 Dec | 7 Mar |
 | [Software developer](https://arbetsformedlingen.se/platsbanken/annonser/31827334) | Blenda Labs | Stockholm | CI/CD, AI tools | 8 Dec | 7 Jan |
-| [Mainframe Developer](https://careers.cognizant.com/global-en/jobs/48024/mainframe-developer/) | Cognizant Technology Solutions Sweden | Stockholm | COBOL, SQL | 8 Dec | 7 Jan |
 | [Gerrit and Virtual Monorepo Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31806830) | Click to Hire |  | Linux | 2 Dec | 28 Feb |
 | [Explore Opportunities in Senior SAP Consulting!](https://multimind.zerolime.se/ams/?89905551-31b1-43e4-91db-866a30ed7ecc) | MultiMind Holding | Stockholm (remote possible) | SAP | 1 Dec | 31 Dec |
 | [Senior RPA Consultant](https://arbetsformedlingen.se/platsbanken/annonser/31788957) | erpOI | Stockholm | Azure, SAP, SQL, Microservices | 27 Nov | 24 Jan |
